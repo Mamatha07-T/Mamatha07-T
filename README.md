@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <!--
 **Mamatha07-T/Mamatha07-T** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Hi 👋 I'm Mamatha
+
+💻 AI & Software Developer  
+🚀 Interested in Generative AI & Web Development  
+📚 Currently learning advanced AI applications  
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/mamatha-aiml
